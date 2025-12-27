@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旋转文字鼠标光标</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>旋转文字鼠标光标展示</h1>
+
+    <div class="input-container">
+        <label for="cursor-text">设置光标文字内容：</label>
+        <input type="text" id="cursor-text" value="XMU_iGEM 2026 promotion video" maxlength="50">
+    </div>
+
+    <p class="instructions">
+        移动鼠标以查看旋转文字光标效果<br>
+        输入框中的文字会实时更新光标上的文字内容<br>
+        光标在鼠标移动时会缓慢旋转，静止时停止旋转
+    </p>
+
+    <!-- 自定义鼠标光标 -->
+    <div id="custom-cursor">
+        <div class="cursor-text" id="cursor-text-element">
+            <!-- 文字将通过JavaScript动态添加 -->
+        </div>
+        <div class="cursor-center"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
